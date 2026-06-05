@@ -1,0 +1,13 @@
+server:
+  port: 8888
+
+spring:
+  application:
+    name: config-server
+
+  cloud:
+    config:
+      server:
+        git:
+          uri: file:///D:/Portfolio/netology_java_micro/spring-cloud-config-task/config-repository
+          default-label: main
